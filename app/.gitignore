@@ -1,0 +1,29 @@
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+.DS_Store
+captures/
+local.properties
+*.hprof
+
+# Kotlin
+*.class
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Keystore
+*.jks
+*.keystore
+
+# Build outputs
+*.apk
+*.aab
